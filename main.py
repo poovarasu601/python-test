@@ -1,1 +1,1 @@
-print("Welcome to the Python test!")
+print("Welcome!")
